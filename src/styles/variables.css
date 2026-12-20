@@ -1,0 +1,64 @@
+:root {
+  /* Core palette from NexBooking specification */
+  --bg-main: #101010;
+  --bg-surface: #191919;
+  --bg-surface-elevated: #202020;
+  --bg-surface-hover: #242424;
+
+  --text-primary: #F5F5F5;
+  --text-secondary: #A3A3A3;
+  --text-muted: #767676;
+
+  --accent-beige: #E6D5B8;
+  --accent-beige-hover: #EFE3CE;
+  --accent-beige-active: #D8C29E;
+  --accent-beige-soft: rgba(230, 213, 184, 0.12);
+  --accent-beige-border: rgba(230, 213, 184, 0.35);
+
+  --border-subtle: #303030;
+  --border-strong: #444444;
+
+  /* Sober semantic status colors for dark-first UI */
+  --status-pending-bg: rgba(230, 213, 184, 0.12);
+  --status-pending-text: #E6D5B8;
+  --status-pending-border: rgba(230, 213, 184, 0.32);
+
+  --status-confirmed-bg: rgba(110, 190, 145, 0.12);
+  --status-confirmed-text: #94D3AF;
+  --status-confirmed-border: rgba(110, 190, 145, 0.3);
+
+  --status-completed-bg: rgba(163, 163, 163, 0.14);
+  --status-completed-text: #D4D4D4;
+  --status-completed-border: rgba(163, 163, 163, 0.28);
+
+  --status-cancelled-bg: rgba(214, 118, 118, 0.12);
+  --status-cancelled-text: #E09898;
+  --status-cancelled-border: rgba(214, 118, 118, 0.3);
+
+  /* Typography */
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+
+  /* Spacing & Radii */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --radius-full: 9999px;
+
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-10: 2.5rem;
+  --space-12: 3rem;
+
+  /* Motion */
+  --transition-fast: 140ms cubic-bezier(0.2, 0.8, 0.2, 1);
+  --transition-base: 200ms cubic-bezier(0.2, 0.8, 0.2, 1);
+
+  /* Layout */
+  --container-max: 1180px;
+  --header-height: 68px;
+}
